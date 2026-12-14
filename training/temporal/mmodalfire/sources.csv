@@ -1,0 +1,37 @@
+id,name,kind,source_x,source_y,crop_x0,crop_y0,crop_size,found_by
+mm_01,Cotton 1,fire,1148,384,878,114,540,flame colour
+mm_02,Cotton 2,fire,1152,384,882,114,540,flame colour
+mm_03,Cotton 3,fire,1152,388,882,118,540,flame colour
+mm_04,Cotton 4,fire,1132,392,862,122,540,flame colour
+mm_05,Cotton 5,fire,1168,240,898,0,540,flame colour
+mm_06,Cotton 6,fire,1095,140,825,0,540,by eye
+mm_07,Cotton 7,fire,1196,224,926,0,540,flame colour
+mm_08,Cotton 8,fire,852,180,582,0,540,flame colour
+mm_09,Cotton 9,fire,868,184,598,0,540,flame colour
+mm_10,N-heptane 1,fire,1184,224,914,0,540,flame colour
+mm_11,N-heptane 2,fire,1216,220,946,0,540,flame colour
+mm_12,N-heptane 3,fire,1192,188,922,0,540,flame colour
+mm_13,N-heptane 4,fire,1144,252,874,0,540,flame colour
+mm_14,N-heptane 5,fire,1164,104,894,0,540,flame colour
+mm_15,N-heptane 6,fire,1188,128,918,0,540,flame colour
+mm_16,N-heptane 7,fire,856,184,586,0,540,flame colour
+mm_17,N-heptane 8,fire,860,136,590,0,540,flame colour
+mm_18,Polyurethane 1,fire,1164,188,894,0,540,flame colour
+mm_19,Polyurethane 2,fire,1108,644,838,374,540,flame colour
+mm_20,Polyurethane 3,fire,1104,612,834,342,540,flame colour
+mm_21,Polyurethane 4,fire,1044,628,774,358,540,flame colour
+mm_22,Polyurethane 5,fire,1068,660,798,390,540,flame colour
+mm_23,Wood1,fire,1110,280,840,10,540,by eye
+mm_24,Wood2,fire,1150,240,880,0,540,by eye
+mm_25,Wood3,fire,1270,395,1000,125,540,by eye
+mm_26,Wood4,fire,1136,484,866,214,540,flame colour
+mm_27,Dry ice1,dry_ice,1120,330,850,60,540,by eye
+mm_28,Dry ice2,dry_ice,1120,330,850,60,540,by eye
+mm_29,Dry ice3,dry_ice,1120,330,850,60,540,by eye
+mm_30,Dry ice4,dry_ice,1120,330,850,60,540,by eye
+mm_31,Mist1,mist,1120,600,850,330,540,by eye
+mm_32,Mist2,mist,1120,600,850,330,540,by eye
+mm_33,Mist3,mist,1125,250,855,0,540,by eye
+mm_34,Mist4,mist,1140,260,870,0,540,by eye
+mm_35,Blank control 1,blank,1120,400,850,130,540,by eye
+mm_36,Blank control 2,blank,1120,400,850,130,540,by eye

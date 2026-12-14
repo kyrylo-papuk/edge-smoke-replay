@@ -1,0 +1,9 @@
+# Keep Kaggle's matching torch/torchvision CUDA installation.
+ultralytics==8.4.236
+datasets==3.6.0
+kagglehub==0.3.13
+onnx>=1.17,<2
+onnxruntime==1.32.0
+PyYAML>=6,<7
+Pillow>=10
+numpy>=1.26

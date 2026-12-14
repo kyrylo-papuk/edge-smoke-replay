@@ -1,0 +1,27 @@
+{
+  "source": "models\\survany_yolox_tiny_416.onnx",
+  "source_sha256": "808ce9b61dcc389758893cefd178d12ca60c9dfc0367695a0e1781c260757912",
+  "output": "models\\survany_yolox_tiny_416.int8.onnx",
+  "output_sha256": "22928710d62a86ff29238468ca6ccb3636c7ece88f788d3d844c8c5cc4e0e133",
+  "source_opset": 11,
+  "raw_output_max_abs_difference_median": 2.119079113006592,
+  "raw_output_max_abs_difference_max": 3.270092487335205,
+  "source_bytes": 20168323,
+  "output_bytes": 5534790,
+  "kind": "yolox",
+  "input_size": 416,
+  "method": "minmax",
+  "calibration_frames": 200,
+  "calibration_clips": {
+    "firesense_testneg07_813": 32,
+    "firesense_testneg08_814": 31,
+    "firesense_testpos04_820": 79,
+    "firesense_testpos08_824": 25,
+    "firesense_testpos13_829": 16,
+    "kitzsteinhorn_clouds": 27,
+    "kyamuhunga_fog": 12,
+    "tamagawa_vent": 37
+  },
+  "nodes_kept_float": 0,
+  "exclude_from": ""
+}

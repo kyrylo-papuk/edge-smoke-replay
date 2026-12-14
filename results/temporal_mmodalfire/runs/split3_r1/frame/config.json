@@ -1,0 +1,20 @@
+{
+  "run": "/root/smoke_gpu/out_mm/split3_r1/frame",
+  "arm": "frame",
+  "split": 3,
+  "repeat": 1,
+  "seed": 113,
+  "videos": "/home/root/smoke_gpu/mm/videos",
+  "splits_dir": "/home/root/smoke_gpu/mm/split",
+  "size": 180,
+  "crop": 160,
+  "batch": 16,
+  "epochs": 8,
+  "lr": 0.0003,
+  "hidden": 64,
+  "backbone": "mobilenet_v3_small",
+  "workers": 6,
+  "limit": 0,
+  "excluded": [],
+  "select": "last"
+}

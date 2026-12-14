@@ -1,0 +1,153 @@
+{
+  "status": "complete",
+  "arm": "gru",
+  "split": 1,
+  "seed": 111,
+  "parameters": 415225,
+  "batches": 3904,
+  "optimizer_steps": 3900,
+  "expected_steps": 3904,
+  "best_epoch": 7,
+  "best_val_ap": 0.43680834901426874,
+  "threshold_from_validation": -0.5954064130783081,
+  "validation": {
+    "tp": 189,
+    "fp": 255,
+    "fn": 84,
+    "tn": 1002,
+    "precision": 0.42567567567567566,
+    "recall": 0.6923076923076923,
+    "f1": 0.5271966527196652,
+    "threshold": -0.5954064130783081,
+    "average_precision": 0.43680834901426874,
+    "auroc": 0.8255833267766441,
+    "clips": 1530,
+    "positives": 273
+  },
+  "test": {
+    "tp": 731,
+    "fp": 610,
+    "fn": 397,
+    "tn": 1481,
+    "precision": 0.5451155853840418,
+    "recall": 0.6480496453900709,
+    "f1": 0.5921425678412313,
+    "threshold": -0.5954064130783081,
+    "average_precision": 0.6378727797730934,
+    "auroc": 0.755817527668393,
+    "clips": 3219,
+    "positives": 1128
+  },
+  "views": [
+    [
+      "0-0",
+      "0-1",
+      "0-10",
+      "0-12",
+      "0-13",
+      "0-3",
+      "0-4",
+      "0-6",
+      "0-7",
+      "0-8"
+    ],
+    [
+      "0-11",
+      "0-5"
+    ],
+    [
+      "0-14",
+      "0-2",
+      "0-9",
+      "1-0",
+      "2-0",
+      "2-1",
+      "2-2"
+    ]
+  ],
+  "seconds": 2060.8910709680003,
+  "device": "cuda",
+  "config": {
+    "run": "/kaggle/working/temporal/split1_r1/gru",
+    "arm": "gru",
+    "split": 1,
+    "repeat": 1,
+    "seed": 111,
+    "videos": "/tmp/rise/videos",
+    "splits_dir": "/tmp/rise/split",
+    "size": 180,
+    "crop": 160,
+    "batch": 16,
+    "epochs": 8,
+    "lr": 0.0003,
+    "hidden": 64,
+    "backbone": "mobilenet_v3_small",
+    "workers": 2,
+    "limit": 0,
+    "excluded": []
+  },
+  "test_shuffled_frame_order": [
+    {
+      "shuffle_seed": 1,
+      "tp": 729,
+      "fp": 625,
+      "fn": 399,
+      "tn": 1466,
+      "precision": 0.5384047267355982,
+      "recall": 0.6462765957446809,
+      "f1": 0.5874294923448831,
+      "threshold": -0.5954064130783081,
+      "average_precision": 0.6384366510801276,
+      "auroc": 0.7566438485098242,
+      "clips": 3219,
+      "positives": 1128
+    },
+    {
+      "shuffle_seed": 2,
+      "tp": 731,
+      "fp": 617,
+      "fn": 397,
+      "tn": 1474,
+      "precision": 0.5422848664688428,
+      "recall": 0.6480496453900709,
+      "f1": 0.5904684975767367,
+      "threshold": -0.5954064130783081,
+      "average_precision": 0.6377558081418113,
+      "auroc": 0.7558815473949483,
+      "clips": 3219,
+      "positives": 1128
+    },
+    {
+      "shuffle_seed": 3,
+      "tp": 731,
+      "fp": 619,
+      "fn": 397,
+      "tn": 1472,
+      "precision": 0.5414814814814815,
+      "recall": 0.6480496453900709,
+      "f1": 0.5899919289749798,
+      "threshold": -0.5954064130783081,
+      "average_precision": 0.6377399773505092,
+      "auroc": 0.7562455270985751,
+      "clips": 3219,
+      "positives": 1128
+    }
+  ],
+  "onnx_step": {
+    "path": "/kaggle/working/temporal/split1_r1/gru/step.onnx",
+    "sha256": "a405c6b861f8ee6d14f5b304acdbea1050b1098bbc6296d0467fb8608526ccbf",
+    "bytes": 1680025,
+    "state_shape": [
+      1,
+      64,
+      12,
+      12
+    ],
+    "max_abs_logit_difference": 0.0,
+    "max_abs_state_difference": 3.039836883544922e-06,
+    "cpu_ms_per_frame_p50": 1.9273164998594439,
+    "cpu_ms_per_frame_p95": 2.1277549501064636,
+    "threads": 2,
+    "note": "timed on the training machine's CPU, not on the target device"
+  }
+}

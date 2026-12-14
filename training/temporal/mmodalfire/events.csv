@@ -1,0 +1,37 @@
+id,crop_ok,last_clean,first_visible,first_flame,last_flame,last_visible,phenomenon,people_frames,first_frame,note
+mm_01,yes,06,07,07,24,31,flame+smoke,01 02 03 04 05 06 07 09 10 14 15 16 20 21 22 23 24 25 26,0,tray on shelf top centre; frame 00 different shelf setup; people partial at right edge
+mm_02,yes,06,08,08,31,31,flame,00 01 02 03 06 07 08 09 15,0,tray on shelf centre; small flames persist to end; no clear haze; possible foot frame 12
+mm_03,yes,05,06,06,27,31,flame+smoke,02 04 06 07 18 25,0,tray on shelf centre; blue haze builds from about frame 19
+mm_04,yes,03,04,04,16,31,flame+smoke,01 02 03 04,0,tray on shelf centre; smoke plume frame 17 then dense haze to end
+mm_05,yes,06,08,08,22,31,flame+smoke,00 01 04 05 06 07 14 18 29 31,0,tray on shelf centre; ignition maybe frame 07; tray removed by frame 30
+mm_06,yes,-,00,00,27,31,flame+smoke,,0,flame on shelf top near crop upper edge; burning before frame 00; slow haze
+mm_07,yes,04,05,05,22,31,flame+smoke,00 04,0,tray on shelf top centre; flame shrinks to dot after 17; haze grows
+mm_08,yes,11,12,12,28,31,flame+smoke,02 04 05 06 11,0,tray on shelf upper centre; view shifts between frames 03 and 04; haze later
+mm_09,yes,05,09,09,31,31,flame+smoke,01 02 03 04 06 07 08,0,tray on shelf upper centre; ignition maybe 06 to 08; haze from about 26
+mm_10,yes,04,05,05,31,31,flame,00 01 02 04 06 07 29,0,cup on shelf top centre; person carrying object hides flame in 29; purple cast late
+mm_11,yes,-,00,00,26,31,flame+smoke,02 05 12,0,cup on shelf top centre; flame already burning at 00; faint grey haze after uncertain
+mm_12,yes,01,02,02,31,31,flame,00 01,0,cup on shelf top centre; frame 31 bluish with flattened flame; possible figure at door 29
+mm_13,yes,-,00,00,31,31,flame,05 08,0,cup on shelf top centre; flame burning from 00; small flame in 09 13 15
+mm_14,yes,11,12,12,31,31,flame,00 02 08 09 10 11 29,0,tall shelf; source on top shelf upper centre; strong orange glow in 30
+mm_15,yes,-,00,00,29,31,flame+smoke,06,0,tall shelf top upper centre; flame from 00; milky blue haze in 30 31
+mm_16,yes,04,05,05,31,31,flame,04,0,cup on cart top centre; different camera view; slight bluish cast 29 to 31
+mm_17,yes,-,00,00,30,31,flame+smoke,,0,cup on cart top centre; flame from 00; frame 31 bluish dim maybe haze
+mm_18,yes,01,02,02,31,31,flame+smoke,01 04,0,white slab on shelf centre burns; haze from 14; dense smoke 20 on; magenta glow
+mm_19,yes,03,04,04,24,31,flame+smoke,00 01 02 03 04 29,0,white board on stand centre; strong red colour cast 09-16; grey haze after
+mm_20,yes,03,05,05,31,31,flame+smoke,00 01 04,0,board on stand centre; frame 04 person holds glowing lighter; red cast 10-20
+mm_21,yes,04,05,05,30,31,flame+smoke,00 01 02 05,0,board placed only from frame 02; lit at lower-left corner; purple then red cast
+mm_22,yes,09,10,10,31,31,flame+smoke,00 01 02 03 06 07,0,burnt stand centre; board placed at frame 08; red cast 11-26; embers at end
+mm_23,yes,07,09,-,-,31,smoke,02 04 06 08,1,sheet has no frame 00; hot plate on shelf centre; no plume only dense haze
+mm_24,yes,08,10,21,24,31,flame+smoke,22 27,0,pan on shelf top centre; faint wisp at 09; pan looks purple after flame
+mm_25,yes,06,08,22,23,31,flame+smoke,00,0,pan on shelf lower left; heavy bluish haze; pan glows purple from 24
+mm_26,yes,09,11,20,24,31,flame+smoke,00 01 02 16 25,0,pan on shelf centre; dense haze; purple glow on pan 25-31 maybe small flame
+mm_27,na,31,-,-,-,-,none,00 03 04 12 13 14 15 16 17 19 26,0,shelf with tray centre; people handle tray; frame 11 maybe person at right edge
+mm_28,yes,01,03,-,-,17,vapour,00 01 02 04 15 16 17 26 27,0,tray on shelf top upper centre; mist after bowl poured; people return at 16
+mm_29,yes,02,04,-,-,27,vapour,02 03 08 10 11 30 31,0,tray on shelf top upper centre; white mist pools in tray; end uncertain
+mm_30,yes,05,07,-,-,27,vapour,01 05 06 07 08 09,0,tray on shelf top; mist spills down at 08-09; fades slowly; end uncertain
+mm_31,yes,01,02,-,-,31,vapour,00 01 16,0,white box with tube on floor centre; mist falls beside tube; still running at end
+mm_32,yes,-,01,-,-,30,vapour,00 04 05 06 11 14 31,0,white box with tube on floor centre; frame 00 unsure; mist off at 31
+mm_33,yes,01,03,-,-,23,vapour,02 03 04 14 31,0,very faint mist column beside tube; low confidence; box moved behind shelf posts after 01
+mm_34,yes,01,02,-,-,28,vapour,02 05 06 16 17 23 25 28,0,box with tube on shelf centre; mist blows right; switched off at 28
+mm_35,na,31,-,-,-,-,none,04 05 06 07 08 09 10 30 31,0,device and shelf carried away in 04-07; empty room afterwards; nothing emitted
+mm_36,na,31,-,-,-,-,none,12 13 14 20,0,empty room; no device or shelf in crop; person walks through

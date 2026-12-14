@@ -1,0 +1,39 @@
+clip_id,local_path,label,type,scene_id,duration_seconds,truth,source,file,publisher_label,smoke_seen,flame_seen,lookalike,scene,size,fps
+fsfire_002,firesense/fire_videos/neg/negsVideo10.1072.avi,negative,other,fsfire_002,9.8,no_event,FIRESENSE fire,neg/negsVideo10.1072.avi,negative,no,no,other,indoor,360x288,25.0
+fsfire_003,firesense/fire_videos/neg/negsVideo11.1073.avi,negative,other,fsfire_003,7.2,no_event,FIRESENSE fire,neg/negsVideo11.1073.avi,negative,no,no,other,outdoor_near,320x240,25.0
+fsfire_005,firesense/fire_videos/neg/negsVideo13.1075.avi,negative,light,fsfire_005,11.1,no_event,FIRESENSE fire,neg/negsVideo13.1075.avi,negative,no,no,light,indoor,352x288,24.46
+fsfire_006,firesense/fire_videos/neg/negsVideo14.1076.avi,negative,light,fsfire_006,1.9,no_event,FIRESENSE fire,neg/negsVideo14.1076.avi,negative,no,no,light,outdoor_near,352x288,24.06
+fsfire_007,firesense/fire_videos/neg/negsVideo15.1078.avi,negative,other,fsfire_007,2.9,no_event,FIRESENSE fire,neg/negsVideo15.1078.avi,negative,no,no,other,outdoor_near,1600x1200,19.69
+fsfire_008,firesense/fire_videos/neg/negsVideo16.1077.avi,negative,cloud,fsfire_008,10.6,no_event,FIRESENSE fire,neg/negsVideo16.1077.avi,negative,no,no,cloud,outdoor_far,1600x1200,18.51
+kmu_001,kmu/unpacked/Indoor_outdoor_short_distance_smoke/indoor_daytime_smoke.avi,positive,event,kmu_001,26.2,event,KMU,Indoor_outdoor_short_distance_smoke/indoor_daytime_smoke.avi,smoke,unsure,no,steam,indoor,320x240,24.0
+kmu_003,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_1.avi,negative,other,kmu_003,7.1,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_1.avi,look-alike,no,no,other,indoor,320x240,24.0
+kmu_004,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_10.avi,negative,cloud,kmu_004,76.2,unclear,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_10.avi,look-alike,unsure,no,cloud,outdoor_far,320x240,24.0
+kmu_005,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_2.avi,negative,light,kmu_005,22.1,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_2.avi,look-alike,no,no,light,outdoor_near,320x240,24.0
+kmu_006,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_3.avi,negative,other,kmu_006,35.9,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_3.avi,look-alike,no,no,other,indoor,320x240,24.0
+kmu_007,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_4.avi,negative,cloud,kmu_007,37.7,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_4.avi,look-alike,no,no,cloud,outdoor_far,320x240,24.0
+kmu_008,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_5.avi,negative,fog,kmu_008,342.9,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_5.avi,look-alike,no,no,fog,outdoor_far,320x240,24.0
+kmu_009,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_6.avi,negative,fog,kmu_009,304.9,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_6.avi,look-alike,no,no,fog,outdoor_far,320x240,24.0
+kmu_010,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_7.avi,negative,fog,kmu_010,83.8,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_7.avi,look-alike,no,no,fog,outdoor_far,320x240,24.0
+kmu_011,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_8.avi,negative,cloud,kmu_011,35.4,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_8.avi,look-alike,no,no,cloud,outdoor_far,320x240,24.0
+kmu_012,kmu/unpacked/Smoke_flame_like_moving_object/smoke_or_flame_like_object_9.avi,negative,cloud,kmu_012,117.0,no_event,KMU,Smoke_flame_like_moving_object/smoke_or_flame_like_object_9.avi,look-alike,no,no,cloud,outdoor_far,320x240,24.0
+kmu_013,kmu/unpacked/Wildfire_smoke/wildfire_smoke_1.avi,positive,event,kmu_013,96.9,event,KMU,Wildfire_smoke/wildfire_smoke_1.avi,smoke,yes,no,none,outdoor_far,320x240,24.0
+kmu_015,kmu/unpacked/Wildfire_smoke/wildfire_smoke_3.avi,positive,event,kmu_015,120.2,event,KMU,Wildfire_smoke/wildfire_smoke_3.avi,smoke,yes,no,other,outdoor_far,320x240,24.0
+kmu_016,kmu/unpacked/Wildfire_smoke/wildfire_smoke_4.avi,positive,event,kmu_016,132.2,event,KMU,Wildfire_smoke/wildfire_smoke_4.avi,smoke,yes,no,cloud,outdoor_far,320x240,24.0
+mfire_001,mivia/mivia_fire/fire1.avi,positive,event,mfire_001,47.2,event,MIVIA Fire,fire1.avi,fire,yes,yes,none,outdoor_near,320x240,15.0
+mfire_005,mivia/mivia_fire/fire13.avi,positive,event,mfire_005,66.5,event,MIVIA Fire,fire13.avi,fire,yes,yes,none,indoor,320x240,25.0
+mfire_006,mivia/mivia_fire/fire14.avi,positive,event,mfire_006,369.2,event,MIVIA Fire,fire14.avi,fire,no,yes,other,outdoor_near,320x240,1000.0
+mfire_007,mivia/mivia_fire/fire15.avi,positive,event,mfire_007,16.3,event,MIVIA Fire,fire15.avi,non-fire,yes,no,light,outdoor_near,320x240,15.0
+mfire_008,mivia/mivia_fire/fire16.avi,positive,event,mfire_008,90.0,event,MIVIA Fire,fire16.avi,non-fire,yes,no,other,outdoor_near,320x240,10.0
+mfire_009,mivia/mivia_fire/fire17.avi,negative,none,mfire_009,69.0,unclear,MIVIA Fire,fire17.avi,non-fire,unsure,no,none,outdoor_near,320x240,25.0
+mfire_011,mivia/mivia_fire/fire19.avi,positive,event,mfire_011,63.0,event,MIVIA Fire,fire19.avi,non-fire,yes,yes,none,outdoor_near,320x240,10.0
+mfire_012,mivia/mivia_fire/fire2.avi,positive,event,mfire_012,4.7,event,MIVIA Fire,fire2.avi,fire,unsure,no,cloud,outdoor_far,320x240,29.97
+mfire_013,mivia/mivia_fire/fire20.avi,negative,none,mfire_013,662.2,unclear,MIVIA Fire,fire20.avi,non-fire,unsure,no,none,outdoor_far,320x240,9.0
+mfire_014,mivia/mivia_fire/fire21.avi,negative,none,mfire_014,8.5,unclear,MIVIA Fire,fire21.avi,non-fire,unsure,no,none,outdoor_far,720x480,10.0
+mfire_015,mivia/mivia_fire/fire22.avi,negative,cloud,mfire_015,900.8,unclear,MIVIA Fire,fire22.avi,non-fire,unsure,no,cloud,outdoor_far,480x272,25.0
+mfire_017,mivia/mivia_fire/fire24.avi,positive,event,mfire_017,23.9,event,MIVIA Fire,fire24.avi,non-fire,yes,no,light,indoor,320x240,14.29
+mfire_019,mivia/mivia_fire/fire26.avi,positive,event,mfire_019,121.6,event,MIVIA Fire,fire26.avi,non-fire,yes,no,fog,outdoor_far,720x576,7.0
+mfire_020,mivia/mivia_fire/fire27.avi,positive,event,mfire_020,140.0,event,MIVIA Fire,fire27.avi,non-fire,yes,unsure,none,outdoor_near,320x240,10.0
+mfire_022,mivia/mivia_fire/fire29.avi,positive,event,mfire_022,60.9,event,MIVIA Fire,fire29.avi,non-fire,yes,no,none,outdoor_far,720x576,10.0
+mfire_024,mivia/mivia_fire/fire30.avi,negative,other,mfire_024,128.7,no_event,MIVIA Fire,fire30.avi,non-fire,no,no,other,indoor,800x600,15.0
+mfire_025,mivia/mivia_fire/fire31.avi,negative,other,mfire_025,99.7,no_event,MIVIA Fire,fire31.avi,non-fire,no,no,other,indoor,800x600,15.0
+mfire_028,mivia/mivia_fire/fire6.avi,positive,event,mfire_028,120.1,event,MIVIA Fire,fire6.avi,fire,yes,yes,none,outdoor_near,320x240,10.0

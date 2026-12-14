@@ -1,0 +1,27 @@
+{
+  "source": "models\\survany_yolox_tiny_416.onnx",
+  "source_sha256": "808ce9b61dcc389758893cefd178d12ca60c9dfc0367695a0e1781c260757912",
+  "output": "models\\survany_yolox_tiny_416.int8_floathead.onnx",
+  "output_sha256": "eeae38aa885ebc0376503791e5c9606b08add295d4d3623c122c5b3b57d40f3a",
+  "source_opset": 11,
+  "raw_output_max_abs_difference_median": 2.1313536167144775,
+  "raw_output_max_abs_difference_max": 3.2932121753692627,
+  "source_bytes": 20168323,
+  "output_bytes": 5521872,
+  "kind": "yolox",
+  "input_size": 416,
+  "method": "minmax",
+  "calibration_frames": 200,
+  "calibration_clips": {
+    "firesense_testneg07_813": 32,
+    "firesense_testneg08_814": 31,
+    "firesense_testpos04_820": 79,
+    "firesense_testpos08_824": 25,
+    "firesense_testpos13_829": 16,
+    "kitzsteinhorn_clouds": 27,
+    "kyamuhunga_fog": 12,
+    "tamagawa_vent": 37
+  },
+  "nodes_kept_float": 32,
+  "exclude_from": "/head/cls_convs.0/cls_convs.0.1/act/Mul_output_0,/head/reg_convs.0/reg_convs.0.1/act/Mul_output_0,/head/cls_convs.1/cls_convs.1.1/act/Mul_output_0,/head/reg_convs.1/reg_convs.1.1/act/Mul_output_0,/head/cls_convs.2/cls_convs.2.1/act/Mul_output_0,/head/reg_convs.2/reg_convs.2.1/act/Mul_output_0"
+}

@@ -1,0 +1,60 @@
+split 0 r0 day 0802 frame thr 5.3902: fire 183/235  fire/after_flame 52/57  fire/flame 131/178  no_event 1/94
+      fire experiments found 4/4; vapour experiments with a false alarm 0/0; false alarm in ['mm_04 (before fire)']; delay {'mm_01': 40.0, 'mm_02': 76.8, 'mm_03': 0.0, 'mm_04': 0.0}
+split 0 r0 day 0802 gru   thr 3.1675: fire 201/235  fire/after_flame 51/57  fire/flame 150/178  no_event 2/94
+      fire experiments found 4/4; vapour experiments with a false alarm 0/0; false alarm in ['mm_04 (before fire)']; delay {'mm_01': 48.0, 'mm_02': 34.1, 'mm_03': 0.0, 'mm_04': 0.0}
+split 0 r1 day 0802 frame thr 5.5878: fire 163/235  fire/after_flame 52/57  fire/flame 111/178  no_event 1/94
+      fire experiments found 4/4; vapour experiments with a false alarm 0/0; false alarm in ['mm_04 (before fire)']; delay {'mm_01': 48.0, 'mm_02': 102.4, 'mm_03': 10.0, 'mm_04': 10.0}
+split 0 r1 day 0802 gru   thr 5.2667: fire 146/235  fire/after_flame 47/57  fire/flame 99/178  no_event 0/94
+      fire experiments found 3/4; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_01': 56.0, 'mm_02': None, 'mm_03': 30.2, 'mm_04': 10.0}
+split 0 r2 day 0802 frame thr 5.6871: fire 211/235  fire/after_flame 54/57  fire/flame 157/178  no_event 1/94
+      fire experiments found 4/4; vapour experiments with a false alarm 0/0; false alarm in ['mm_04 (before fire)']; delay {'mm_01': 40.0, 'mm_02': 51.2, 'mm_03': 0.0, 'mm_04': 0.0}
+split 0 r2 day 0802 gru   thr 3.9853: fire 229/235  fire/after_flame 57/57  fire/flame 172/178  no_event 8/94
+      fire experiments found 4/4; vapour experiments with a false alarm 0/0; false alarm in ['mm_01 (before fire)', 'mm_03 (before fire)', 'mm_04 (before fire)']; delay {'mm_01': 16.0, 'mm_02': 34.1, 'mm_03': 0.0, 'mm_04': 0.0}
+split 1 r0 day 0803 frame thr 3.8797: fire 579/584  fire/after_flame 70/70  fire/flame 509/514  no_event 29/152
+      fire experiments found 11/11; vapour experiments with a false alarm 0/0; false alarm in ['mm_07 (before fire)']; delay {'mm_05': 0.0, 'mm_06': 0.0, 'mm_07': 0.0, 'mm_08': 20.3, 'mm_09': 0.0, 'mm_10': 0.0, 'mm_11': 0.0, 'mm_12': 0.0, 'mm_13': 0.0, 'mm_14': 0.0, 'mm_15': 0.0}
+split 1 r0 day 0803 gru   thr 3.1929: fire 583/584  fire/after_flame 70/70  fire/flame 513/514  no_event 46/152
+      fire experiments found 11/11; vapour experiments with a false alarm 0/0; false alarm in ['mm_05 (before fire)', 'mm_07 (before fire)', 'mm_14 (before fire)']; delay {'mm_05': 0.0, 'mm_06': 0.0, 'mm_07': 0.0, 'mm_08': 10.1, 'mm_09': 0.0, 'mm_10': 0.0, 'mm_11': 0.0, 'mm_12': 0.0, 'mm_13': 0.0, 'mm_14': 0.0, 'mm_15': 0.0}
+split 1 r1 day 0803 frame thr 5.0177: fire 544/584  fire/after_flame 70/70  fire/flame 474/514  no_event 22/152
+      fire experiments found 11/11; vapour experiments with a false alarm 0/0; false alarm in ['mm_07 (before fire)']; delay {'mm_05': 0.0, 'mm_06': 0.0, 'mm_07': 0.0, 'mm_08': 20.3, 'mm_09': 0.0, 'mm_10': 0.0, 'mm_11': 0.0, 'mm_12': 266.6, 'mm_13': 0.0, 'mm_14': 0.0, 'mm_15': 0.0}
+split 1 r1 day 0803 gru   thr 4.8319: fire 574/584  fire/after_flame 70/70  fire/flame 504/514  no_event 22/152
+      fire experiments found 11/11; vapour experiments with a false alarm 0/0; false alarm in ['mm_07 (before fire)']; delay {'mm_05': 9.3, 'mm_06': 0.0, 'mm_07': 0.0, 'mm_08': 20.3, 'mm_09': 0.0, 'mm_10': 0.0, 'mm_11': 0.0, 'mm_12': 0.0, 'mm_13': 0.0, 'mm_14': 0.0, 'mm_15': 0.0}
+split 1 r2 day 0803 frame thr 4.9084: fire 572/584  fire/after_flame 70/70  fire/flame 502/514  no_event 24/152
+      fire experiments found 11/11; vapour experiments with a false alarm 0/0; false alarm in ['mm_07 (before fire)', 'mm_08 (before fire)']; delay {'mm_05': 9.3, 'mm_06': 0.0, 'mm_07': 0.0, 'mm_08': 20.3, 'mm_09': 0.0, 'mm_10': 0.0, 'mm_11': 0.0, 'mm_12': 0.0, 'mm_13': 0.0, 'mm_14': 0.0, 'mm_15': 0.0}
+split 1 r2 day 0803 gru   thr 3.4582: fire 575/584  fire/after_flame 70/70  fire/flame 505/514  no_event 29/152
+      fire experiments found 11/11; vapour experiments with a false alarm 0/0; false alarm in ['mm_07 (before fire)', 'mm_08 (before fire)']; delay {'mm_05': 27.9, 'mm_06': 0.0, 'mm_07': 0.0, 'mm_08': 20.3, 'mm_09': 0.0, 'mm_10': 0.0, 'mm_11': 0.0, 'mm_12': 0.0, 'mm_13': 0.0, 'mm_14': 0.0, 'mm_15': 0.0}
+split 2 r0 day 0804 frame thr 5.7728: fire 119/119  fire/after_flame 1/1  fire/flame 118/118  no_event 0/19  vapour 0/117
+      fire experiments found 2/2; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_16': 0.0, 'mm_17': 0.0}
+split 2 r0 day 0804 gru   thr 5.0654: fire 119/119  fire/after_flame 1/1  fire/flame 118/118  no_event 0/19  vapour 0/117
+      fire experiments found 2/2; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_16': 0.0, 'mm_17': 0.0}
+split 2 r1 day 0804 frame thr 2.2858: fire 119/119  fire/after_flame 1/1  fire/flame 118/118  no_event 0/19  vapour 0/117
+      fire experiments found 2/2; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_16': 0.0, 'mm_17': 0.0}
+split 2 r1 day 0804 gru   thr 4.192: fire 119/119  fire/after_flame 1/1  fire/flame 118/118  no_event 19/19  vapour 0/117
+      fire experiments found 2/2; vapour experiments with a false alarm 0/3; false alarm in ['mm_16 (before fire)']; delay {'mm_16': 0.0, 'mm_17': 0.0}
+split 2 r2 day 0804 frame thr 2.1678: fire 119/119  fire/after_flame 1/1  fire/flame 118/118  no_event 0/19  vapour 0/117
+      fire experiments found 2/2; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_16': 0.0, 'mm_17': 0.0}
+split 2 r2 day 0804 gru   thr 3.9328: fire 119/119  fire/after_flame 1/1  fire/flame 118/118  no_event 0/19  vapour 0/117
+      fire experiments found 2/2; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_16': 0.0, 'mm_17': 0.0}
+split 3 r0 day 0808 frame thr 4.4026: fire 243/262  fire/after_flame 16/16  fire/flame 227/246  no_event 0/73
+      fire experiments found 5/5; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_18': 32.0, 'mm_19': 64.0, 'mm_20': 40.0, 'mm_21': 16.0, 'mm_22': 8.0}
+split 3 r0 day 0808 gru   thr 4.7805: fire 239/262  fire/after_flame 16/16  fire/flame 223/246  no_event 0/73
+      fire experiments found 5/5; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_18': 40.0, 'mm_19': 64.0, 'mm_20': 48.0, 'mm_21': 24.0, 'mm_22': 16.0}
+split 3 r1 day 0808 frame thr 3.0645: fire 259/262  fire/after_flame 16/16  fire/flame 243/246  no_event 0/73
+      fire experiments found 5/5; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_18': 24.0, 'mm_19': 0.0, 'mm_20': 0.0, 'mm_21': 0.0, 'mm_22': 0.0}
+split 3 r1 day 0808 gru   thr 2.0288: fire 247/262  fire/after_flame 16/16  fire/flame 231/246  no_event 0/73
+      fire experiments found 5/5; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_18': 40.0, 'mm_19': 45.7, 'mm_20': 32.0, 'mm_21': 8.0, 'mm_22': 0.0}
+split 3 r2 day 0808 frame thr 4.791: fire 245/262  fire/after_flame 16/16  fire/flame 229/246  no_event 0/73
+      fire experiments found 5/5; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_18': 40.0, 'mm_19': 54.9, 'mm_20': 32.0, 'mm_21': 8.0, 'mm_22': 8.0}
+split 3 r2 day 0808 gru   thr 3.1007: fire 247/262  fire/after_flame 16/16  fire/flame 231/246  no_event 0/73
+      fire experiments found 5/5; vapour experiments with a false alarm 0/0; false alarm in none; delay {'mm_18': 16.0, 'mm_19': 64.0, 'mm_20': 16.0, 'mm_21': 16.0, 'mm_22': 16.0}
+split 4 r0 day 0810 frame thr 5.247: fire 231/240  fire/after_flame 59/59  fire/flame 25/25  fire/smoke_only 147/156  no_event 0/148  vapour 0/165
+      fire experiments found 4/4; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_23': 0.0, 'mm_24': 159.8, 'mm_25': 0.0, 'mm_26': 17.7}
+split 4 r0 day 0810 gru   thr 5.354: fire 175/240  fire/after_flame 59/59  fire/flame 16/25  fire/smoke_only 100/156  no_event 0/148  vapour 0/165
+      fire experiments found 4/4; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_23': 0.0, 'mm_24': 39.9, 'mm_25': 0.0, 'mm_26': 0.0}
+split 4 r1 day 0810 frame thr 5.2572: fire 237/240  fire/after_flame 59/59  fire/flame 25/25  fire/smoke_only 153/156  no_event 2/148  vapour 0/165
+      fire experiments found 4/4; vapour experiments with a false alarm 0/3; false alarm in ['mm_25 (before fire)']; delay {'mm_23': 0.0, 'mm_24': 59.9, 'mm_25': 0.0, 'mm_26': 0.0}
+split 4 r1 day 0810 gru   thr 4.9073: fire 226/240  fire/after_flame 55/59  fire/flame 25/25  fire/smoke_only 146/156  no_event 0/148  vapour 0/165
+      fire experiments found 4/4; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_23': 0.0, 'mm_24': 159.8, 'mm_25': 0.0, 'mm_26': 17.7}
+split 4 r2 day 0810 frame thr 5.2257: fire 200/240  fire/after_flame 43/59  fire/flame 25/25  fire/smoke_only 132/156  no_event 0/148  vapour 0/165
+      fire experiments found 4/4; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_23': 103.3, 'mm_24': 299.7, 'mm_25': 0.0, 'mm_26': 53.2}
+split 4 r2 day 0810 gru   thr 4.7485: fire 233/240  fire/after_flame 59/59  fire/flame 25/25  fire/smoke_only 149/156  no_event 0/148  vapour 0/165
+      fire experiments found 4/4; vapour experiments with a false alarm 0/3; false alarm in none; delay {'mm_23': 0.0, 'mm_24': 139.9, 'mm_25': 0.0, 'mm_26': 0.0}

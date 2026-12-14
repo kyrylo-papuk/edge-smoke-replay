@@ -1,0 +1,19 @@
+{
+  "source": "https://www.kaggle.com/api/v1/datasets/list/sayedgamal99/smoke-fire-detection-yolo",
+  "date": "2026-12-12",
+  "pages": 9,
+  "files_examined": 1800,
+  "public_examples": [
+    "data/test/images/PublicDataset01055.jpg",
+    "data/test/images/PublicDataset01056.jpg",
+    "data/test/images/PublicDataset01057.jpg",
+    "data/test/images/PublicDataset01058.jpg",
+    "data/test/images/PublicDataset01059.jpg"
+  ],
+  "names_verified": true,
+  "class_names": [
+    "smoke",
+    "fire"
+  ],
+  "source_readme": "https://github.com/gaia-solutions-on-demand/DFireDataset"
+}

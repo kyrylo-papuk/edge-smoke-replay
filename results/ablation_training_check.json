@@ -1,0 +1,89 @@
+{
+ "42": {
+  "train_images": 4500,
+  "A": {
+   "status": "complete",
+   "epochs": 40,
+   "batch": 16,
+   "seed": 42,
+   "batches": 11280,
+   "optimizer_steps": 11280,
+   "results_rows": 40,
+   "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+   "expected_steps": 11280,
+   "last_onnx_sha256": "540c4651acf3539b538089842113287eac0a1ae116bf8fa8efc5b61d96b2e995"
+  },
+  "B": {
+   "status": "complete",
+   "epochs": 40,
+   "batch": 16,
+   "seed": 42,
+   "batches": 11280,
+   "optimizer_steps": 11280,
+   "results_rows": 40,
+   "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+   "expected_steps": 11280,
+   "last_onnx_sha256": "cf21216304882a56a50b7f29df98687228642f14baf5cec5dceb99808ed5c833"
+  },
+  "problems": [],
+  "matched_training": true
+ },
+ "43": {
+  "train_images": 4500,
+  "A": {
+   "status": "complete",
+   "epochs": 40,
+   "batch": 16,
+   "seed": 43,
+   "batches": 11280,
+   "optimizer_steps": 11280,
+   "results_rows": 40,
+   "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+   "expected_steps": 11280,
+   "last_onnx_sha256": "f79f776125693622837d3221e3aba105b9eda4d75a12e3733a633dcb47b81232"
+  },
+  "B": {
+   "status": "complete",
+   "epochs": 40,
+   "batch": 16,
+   "seed": 43,
+   "batches": 11280,
+   "optimizer_steps": 11280,
+   "results_rows": 40,
+   "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+   "expected_steps": 11280,
+   "last_onnx_sha256": "a52ec55f3333cf6014afb1cc212406756ef1c2a4743e03a81a941423449f45fd"
+  },
+  "problems": [],
+  "matched_training": true
+ },
+ "44": {
+  "train_images": 4500,
+  "A": {
+   "status": "complete",
+   "epochs": 40,
+   "batch": 16,
+   "seed": 44,
+   "batches": 11280,
+   "optimizer_steps": 11280,
+   "results_rows": 40,
+   "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+   "expected_steps": 11280,
+   "last_onnx_sha256": "e59e88f809e0de8a8f67817cee86dff70eae3c49141e13b8876935c1c97eb0cb"
+  },
+  "B": {
+   "status": "complete",
+   "epochs": 40,
+   "batch": 16,
+   "seed": 44,
+   "batches": 11280,
+   "optimizer_steps": 11280,
+   "results_rows": 40,
+   "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+   "expected_steps": 11280,
+   "last_onnx_sha256": "ef3a33bce5e279159b6fde589e1edfac49b7f8436f78bb3a09b67a290e63e66d"
+  },
+  "problems": [],
+  "matched_training": true
+ }
+}

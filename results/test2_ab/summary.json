@@ -1,0 +1,88 @@
+{
+ "setting": {
+  "threshold": 0.45,
+  "k": 3,
+  "n": 5
+ },
+ "setting_from": "results/ablation_s42/results.json",
+ "models": [
+  {
+   "model": "s42_A",
+   "smoke": {
+    "event": "4/16",
+    "no_event": "2/17",
+    "unclear": "3/5"
+   },
+   "smoke_fire": {
+    "event": "6/16",
+    "no_event": "2/17",
+    "unclear": "3/5"
+   }
+  },
+  {
+   "model": "s42_B",
+   "smoke": {
+    "event": "6/16",
+    "no_event": "0/17",
+    "unclear": "1/5"
+   },
+   "smoke_fire": {
+    "event": "8/16",
+    "no_event": "0/17",
+    "unclear": "1/5"
+   }
+  },
+  {
+   "model": "s43_A",
+   "smoke": {
+    "event": "7/16",
+    "no_event": "0/17",
+    "unclear": "2/5"
+   },
+   "smoke_fire": {
+    "event": "8/16",
+    "no_event": "0/17",
+    "unclear": "2/5"
+   }
+  },
+  {
+   "model": "s43_B",
+   "smoke": {
+    "event": "5/16",
+    "no_event": "0/17",
+    "unclear": "3/5"
+   },
+   "smoke_fire": {
+    "event": "6/16",
+    "no_event": "0/17",
+    "unclear": "3/5"
+   }
+  },
+  {
+   "model": "s44_A",
+   "smoke": {
+    "event": "5/16",
+    "no_event": "3/17",
+    "unclear": "2/5"
+   },
+   "smoke_fire": {
+    "event": "7/16",
+    "no_event": "3/17",
+    "unclear": "2/5"
+   }
+  },
+  {
+   "model": "s44_B",
+   "smoke": {
+    "event": "6/16",
+    "no_event": "2/17",
+    "unclear": "2/5"
+   },
+   "smoke_fire": {
+    "event": "8/16",
+    "no_event": "3/17",
+    "unclear": "2/5"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1324 @@
+[
+ {
+  "split": 0,
+  "repeat": 0,
+  "seed": 100,
+  "arm": "frame",
+  "test_day": "0802",
+  "threshold": 5.3902,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9906,
+  "alarms_of_clips": {
+   "fire": "183/235",
+   "fire/after_flame": "52/57",
+   "fire/flame": "131/178",
+   "no_event": "1/94"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 183,
+    "no_event": 1
+   },
+   {
+    "fire": 183,
+    "no_event": 1
+   },
+   {
+    "fire": 183,
+    "no_event": 1
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_04 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_01": 40.0,
+   "mm_02": 76.8,
+   "mm_03": 0.0,
+   "mm_04": 0.0
+  }
+ },
+ {
+  "split": 0,
+  "repeat": 0,
+  "seed": 100,
+  "arm": "gru",
+  "test_day": "0802",
+  "threshold": 3.1675,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9929,
+  "alarms_of_clips": {
+   "fire": "201/235",
+   "fire/after_flame": "51/57",
+   "fire/flame": "150/178",
+   "no_event": "2/94"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 197,
+    "no_event": 1
+   },
+   {
+    "fire": 198,
+    "no_event": 2
+   },
+   {
+    "fire": 198,
+    "no_event": 3
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_04 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_01": 48.0,
+   "mm_02": 34.1,
+   "mm_03": 0.0,
+   "mm_04": 0.0
+  }
+ },
+ {
+  "split": 0,
+  "repeat": 1,
+  "seed": 110,
+  "arm": "frame",
+  "test_day": "0802",
+  "threshold": 5.5878,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9955,
+  "alarms_of_clips": {
+   "fire": "163/235",
+   "fire/after_flame": "52/57",
+   "fire/flame": "111/178",
+   "no_event": "1/94"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 163,
+    "no_event": 1
+   },
+   {
+    "fire": 163,
+    "no_event": 1
+   },
+   {
+    "fire": 163,
+    "no_event": 1
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_04 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_01": 48.0,
+   "mm_02": 102.4,
+   "mm_03": 10.0,
+   "mm_04": 10.0
+  }
+ },
+ {
+  "split": 0,
+  "repeat": 1,
+  "seed": 110,
+  "arm": "gru",
+  "test_day": "0802",
+  "threshold": 5.2667,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9957,
+  "alarms_of_clips": {
+   "fire": "146/235",
+   "fire/after_flame": "47/57",
+   "fire/flame": "99/178",
+   "no_event": "0/94"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 145,
+    "no_event": 0
+   },
+   {
+    "fire": 146,
+    "no_event": 0
+   },
+   {
+    "fire": 149,
+    "no_event": 1
+   }
+  ],
+  "fire_experiments_found": "3/4",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_01": 56.0,
+   "mm_02": null,
+   "mm_03": 30.2,
+   "mm_04": 10.0
+  }
+ },
+ {
+  "split": 0,
+  "repeat": 2,
+  "seed": 120,
+  "arm": "frame",
+  "test_day": "0802",
+  "threshold": 5.6871,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9966,
+  "alarms_of_clips": {
+   "fire": "211/235",
+   "fire/after_flame": "54/57",
+   "fire/flame": "157/178",
+   "no_event": "1/94"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 211,
+    "no_event": 1
+   },
+   {
+    "fire": 211,
+    "no_event": 1
+   },
+   {
+    "fire": 211,
+    "no_event": 1
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_04 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_01": 40.0,
+   "mm_02": 51.2,
+   "mm_03": 0.0,
+   "mm_04": 0.0
+  }
+ },
+ {
+  "split": 0,
+  "repeat": 2,
+  "seed": 120,
+  "arm": "gru",
+  "test_day": "0802",
+  "threshold": 3.9853,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9955,
+  "alarms_of_clips": {
+   "fire": "229/235",
+   "fire/after_flame": "57/57",
+   "fire/flame": "172/178",
+   "no_event": "8/94"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 230,
+    "no_event": 11
+   },
+   {
+    "fire": 230,
+    "no_event": 8
+   },
+   {
+    "fire": 230,
+    "no_event": 11
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_01 (before fire)",
+   "mm_03 (before fire)",
+   "mm_04 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_01": 16.0,
+   "mm_02": 34.1,
+   "mm_03": 0.0,
+   "mm_04": 0.0
+  }
+ },
+ {
+  "split": 1,
+  "repeat": 0,
+  "seed": 101,
+  "arm": "frame",
+  "test_day": "0803",
+  "threshold": 3.8797,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9666,
+  "alarms_of_clips": {
+   "fire": "579/584",
+   "fire/after_flame": "70/70",
+   "fire/flame": "509/514",
+   "no_event": "29/152"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 579,
+    "no_event": 29
+   },
+   {
+    "fire": 579,
+    "no_event": 29
+   },
+   {
+    "fire": 579,
+    "no_event": 29
+   }
+  ],
+  "fire_experiments_found": "11/11",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_07 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_05": 0.0,
+   "mm_06": 0.0,
+   "mm_07": 0.0,
+   "mm_08": 20.3,
+   "mm_09": 0.0,
+   "mm_10": 0.0,
+   "mm_11": 0.0,
+   "mm_12": 0.0,
+   "mm_13": 0.0,
+   "mm_14": 0.0,
+   "mm_15": 0.0
+  }
+ },
+ {
+  "split": 1,
+  "repeat": 0,
+  "seed": 101,
+  "arm": "gru",
+  "test_day": "0803",
+  "threshold": 3.1929,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9839,
+  "alarms_of_clips": {
+   "fire": "583/584",
+   "fire/after_flame": "70/70",
+   "fire/flame": "513/514",
+   "no_event": "46/152"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 583,
+    "no_event": 45
+   },
+   {
+    "fire": 583,
+    "no_event": 46
+   },
+   {
+    "fire": 583,
+    "no_event": 45
+   }
+  ],
+  "fire_experiments_found": "11/11",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_05 (before fire)",
+   "mm_07 (before fire)",
+   "mm_14 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_05": 0.0,
+   "mm_06": 0.0,
+   "mm_07": 0.0,
+   "mm_08": 10.1,
+   "mm_09": 0.0,
+   "mm_10": 0.0,
+   "mm_11": 0.0,
+   "mm_12": 0.0,
+   "mm_13": 0.0,
+   "mm_14": 0.0,
+   "mm_15": 0.0
+  }
+ },
+ {
+  "split": 1,
+  "repeat": 1,
+  "seed": 111,
+  "arm": "frame",
+  "test_day": "0803",
+  "threshold": 5.0177,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9951,
+  "alarms_of_clips": {
+   "fire": "544/584",
+   "fire/after_flame": "70/70",
+   "fire/flame": "474/514",
+   "no_event": "22/152"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 544,
+    "no_event": 22
+   },
+   {
+    "fire": 544,
+    "no_event": 22
+   },
+   {
+    "fire": 544,
+    "no_event": 22
+   }
+  ],
+  "fire_experiments_found": "11/11",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_07 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_05": 0.0,
+   "mm_06": 0.0,
+   "mm_07": 0.0,
+   "mm_08": 20.3,
+   "mm_09": 0.0,
+   "mm_10": 0.0,
+   "mm_11": 0.0,
+   "mm_12": 266.6,
+   "mm_13": 0.0,
+   "mm_14": 0.0,
+   "mm_15": 0.0
+  }
+ },
+ {
+  "split": 1,
+  "repeat": 1,
+  "seed": 111,
+  "arm": "gru",
+  "test_day": "0803",
+  "threshold": 4.8319,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9977,
+  "alarms_of_clips": {
+   "fire": "574/584",
+   "fire/after_flame": "70/70",
+   "fire/flame": "504/514",
+   "no_event": "22/152"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 573,
+    "no_event": 22
+   },
+   {
+    "fire": 571,
+    "no_event": 21
+   },
+   {
+    "fire": 576,
+    "no_event": 20
+   }
+  ],
+  "fire_experiments_found": "11/11",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_07 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_05": 9.3,
+   "mm_06": 0.0,
+   "mm_07": 0.0,
+   "mm_08": 20.3,
+   "mm_09": 0.0,
+   "mm_10": 0.0,
+   "mm_11": 0.0,
+   "mm_12": 0.0,
+   "mm_13": 0.0,
+   "mm_14": 0.0,
+   "mm_15": 0.0
+  }
+ },
+ {
+  "split": 1,
+  "repeat": 2,
+  "seed": 121,
+  "arm": "frame",
+  "test_day": "0803",
+  "threshold": 4.9084,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9946,
+  "alarms_of_clips": {
+   "fire": "572/584",
+   "fire/after_flame": "70/70",
+   "fire/flame": "502/514",
+   "no_event": "24/152"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 572,
+    "no_event": 24
+   },
+   {
+    "fire": 572,
+    "no_event": 24
+   },
+   {
+    "fire": 572,
+    "no_event": 24
+   }
+  ],
+  "fire_experiments_found": "11/11",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_07 (before fire)",
+   "mm_08 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_05": 9.3,
+   "mm_06": 0.0,
+   "mm_07": 0.0,
+   "mm_08": 20.3,
+   "mm_09": 0.0,
+   "mm_10": 0.0,
+   "mm_11": 0.0,
+   "mm_12": 0.0,
+   "mm_13": 0.0,
+   "mm_14": 0.0,
+   "mm_15": 0.0
+  }
+ },
+ {
+  "split": 1,
+  "repeat": 2,
+  "seed": 121,
+  "arm": "gru",
+  "test_day": "0803",
+  "threshold": 3.4582,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9927,
+  "alarms_of_clips": {
+   "fire": "575/584",
+   "fire/after_flame": "70/70",
+   "fire/flame": "505/514",
+   "no_event": "29/152"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 576,
+    "no_event": 29
+   },
+   {
+    "fire": 576,
+    "no_event": 28
+   },
+   {
+    "fire": 577,
+    "no_event": 26
+   }
+  ],
+  "fire_experiments_found": "11/11",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [
+   "mm_07 (before fire)",
+   "mm_08 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_05": 27.9,
+   "mm_06": 0.0,
+   "mm_07": 0.0,
+   "mm_08": 20.3,
+   "mm_09": 0.0,
+   "mm_10": 0.0,
+   "mm_11": 0.0,
+   "mm_12": 0.0,
+   "mm_13": 0.0,
+   "mm_14": 0.0,
+   "mm_15": 0.0
+  }
+ },
+ {
+  "split": 2,
+  "repeat": 0,
+  "seed": 102,
+  "arm": "frame",
+  "test_day": "0804",
+  "threshold": 5.7728,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "119/119",
+   "fire/after_flame": "1/1",
+   "fire/flame": "118/118",
+   "no_event": "0/19",
+   "vapour": "0/117"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "2/2",
+  "experiments_without_fire": 3,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_16": 0.0,
+   "mm_17": 0.0
+  }
+ },
+ {
+  "split": 2,
+  "repeat": 0,
+  "seed": 102,
+  "arm": "gru",
+  "test_day": "0804",
+  "threshold": 5.0654,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "119/119",
+   "fire/after_flame": "1/1",
+   "fire/flame": "118/118",
+   "no_event": "0/19",
+   "vapour": "0/117"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 117,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 118,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "2/2",
+  "experiments_without_fire": 3,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_16": 0.0,
+   "mm_17": 0.0
+  }
+ },
+ {
+  "split": 2,
+  "repeat": 1,
+  "seed": 112,
+  "arm": "frame",
+  "test_day": "0804",
+  "threshold": 2.2858,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "119/119",
+   "fire/after_flame": "1/1",
+   "fire/flame": "118/118",
+   "no_event": "0/19",
+   "vapour": "0/117"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "2/2",
+  "experiments_without_fire": 3,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_16": 0.0,
+   "mm_17": 0.0
+  }
+ },
+ {
+  "split": 2,
+  "repeat": 1,
+  "seed": 112,
+  "arm": "gru",
+  "test_day": "0804",
+  "threshold": 4.192,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "119/119",
+   "fire/after_flame": "1/1",
+   "fire/flame": "118/118",
+   "no_event": "19/19",
+   "vapour": "0/117"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 19
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 19
+   },
+   {
+    "fire": 119,
+    "vapour": 1,
+    "no_event": 17
+   }
+  ],
+  "fire_experiments_found": "2/2",
+  "experiments_without_fire": 3,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [
+   "mm_16 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_16": 0.0,
+   "mm_17": 0.0
+  }
+ },
+ {
+  "split": 2,
+  "repeat": 2,
+  "seed": 122,
+  "arm": "frame",
+  "test_day": "0804",
+  "threshold": 2.1678,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "119/119",
+   "fire/after_flame": "1/1",
+   "fire/flame": "118/118",
+   "no_event": "0/19",
+   "vapour": "0/117"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "2/2",
+  "experiments_without_fire": 3,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_16": 0.0,
+   "mm_17": 0.0
+  }
+ },
+ {
+  "split": 2,
+  "repeat": 2,
+  "seed": 122,
+  "arm": "gru",
+  "test_day": "0804",
+  "threshold": 3.9328,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "119/119",
+   "fire/after_flame": "1/1",
+   "fire/flame": "118/118",
+   "no_event": "0/19",
+   "vapour": "0/117"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 119,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "2/2",
+  "experiments_without_fire": 3,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_16": 0.0,
+   "mm_17": 0.0
+  }
+ },
+ {
+  "split": 3,
+  "repeat": 0,
+  "seed": 103,
+  "arm": "frame",
+  "test_day": "0808",
+  "threshold": 4.4026,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9999,
+  "alarms_of_clips": {
+   "fire": "243/262",
+   "fire/after_flame": "16/16",
+   "fire/flame": "227/246",
+   "no_event": "0/73"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 243,
+    "no_event": 0
+   },
+   {
+    "fire": 243,
+    "no_event": 0
+   },
+   {
+    "fire": 243,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "5/5",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_18": 32.0,
+   "mm_19": 64.0,
+   "mm_20": 40.0,
+   "mm_21": 16.0,
+   "mm_22": 8.0
+  }
+ },
+ {
+  "split": 3,
+  "repeat": 0,
+  "seed": 103,
+  "arm": "gru",
+  "test_day": "0808",
+  "threshold": 4.7805,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9996,
+  "alarms_of_clips": {
+   "fire": "239/262",
+   "fire/after_flame": "16/16",
+   "fire/flame": "223/246",
+   "no_event": "0/73"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 241,
+    "no_event": 0
+   },
+   {
+    "fire": 239,
+    "no_event": 0
+   },
+   {
+    "fire": 241,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "5/5",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_18": 40.0,
+   "mm_19": 64.0,
+   "mm_20": 48.0,
+   "mm_21": 24.0,
+   "mm_22": 16.0
+  }
+ },
+ {
+  "split": 3,
+  "repeat": 1,
+  "seed": 113,
+  "arm": "frame",
+  "test_day": "0808",
+  "threshold": 3.0645,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9986,
+  "alarms_of_clips": {
+   "fire": "259/262",
+   "fire/after_flame": "16/16",
+   "fire/flame": "243/246",
+   "no_event": "0/73"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 259,
+    "no_event": 0
+   },
+   {
+    "fire": 259,
+    "no_event": 0
+   },
+   {
+    "fire": 259,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "5/5",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_18": 24.0,
+   "mm_19": 0.0,
+   "mm_20": 0.0,
+   "mm_21": 0.0,
+   "mm_22": 0.0
+  }
+ },
+ {
+  "split": 3,
+  "repeat": 1,
+  "seed": 113,
+  "arm": "gru",
+  "test_day": "0808",
+  "threshold": 2.0288,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9991,
+  "alarms_of_clips": {
+   "fire": "247/262",
+   "fire/after_flame": "16/16",
+   "fire/flame": "231/246",
+   "no_event": "0/73"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 250,
+    "no_event": 0
+   },
+   {
+    "fire": 248,
+    "no_event": 0
+   },
+   {
+    "fire": 250,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "5/5",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_18": 40.0,
+   "mm_19": 45.7,
+   "mm_20": 32.0,
+   "mm_21": 8.0,
+   "mm_22": 0.0
+  }
+ },
+ {
+  "split": 3,
+  "repeat": 2,
+  "seed": 123,
+  "arm": "frame",
+  "test_day": "0808",
+  "threshold": 4.791,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9985,
+  "alarms_of_clips": {
+   "fire": "245/262",
+   "fire/after_flame": "16/16",
+   "fire/flame": "229/246",
+   "no_event": "0/73"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 245,
+    "no_event": 0
+   },
+   {
+    "fire": 245,
+    "no_event": 0
+   },
+   {
+    "fire": 245,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "5/5",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_18": 40.0,
+   "mm_19": 54.9,
+   "mm_20": 32.0,
+   "mm_21": 8.0,
+   "mm_22": 8.0
+  }
+ },
+ {
+  "split": 3,
+  "repeat": 2,
+  "seed": 123,
+  "arm": "gru",
+  "test_day": "0808",
+  "threshold": 3.1007,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "247/262",
+   "fire/after_flame": "16/16",
+   "fire/flame": "231/246",
+   "no_event": "0/73"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 248,
+    "no_event": 0
+   },
+   {
+    "fire": 246,
+    "no_event": 0
+   },
+   {
+    "fire": 247,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "5/5",
+  "experiments_without_fire": 0,
+  "vapour_experiments_with_false_alarm": "0/0",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_18": 16.0,
+   "mm_19": 64.0,
+   "mm_20": 16.0,
+   "mm_21": 16.0,
+   "mm_22": 16.0
+  }
+ },
+ {
+  "split": 4,
+  "repeat": 0,
+  "seed": 104,
+  "arm": "frame",
+  "test_day": "0810",
+  "threshold": 5.247,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9992,
+  "alarms_of_clips": {
+   "fire": "231/240",
+   "fire/after_flame": "59/59",
+   "fire/flame": "25/25",
+   "fire/smoke_only": "147/156",
+   "no_event": "0/148",
+   "vapour": "0/165"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 231,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 231,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 231,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 5,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_23": 0.0,
+   "mm_24": 159.8,
+   "mm_25": 0.0,
+   "mm_26": 17.7
+  }
+ },
+ {
+  "split": 4,
+  "repeat": 0,
+  "seed": 104,
+  "arm": "gru",
+  "test_day": "0810",
+  "threshold": 5.354,
+  "kept_epoch": 8,
+  "test_average_precision": 1.0,
+  "alarms_of_clips": {
+   "fire": "175/240",
+   "fire/after_flame": "59/59",
+   "fire/flame": "16/25",
+   "fire/smoke_only": "100/156",
+   "no_event": "0/148",
+   "vapour": "0/165"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 180,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 177,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 177,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 5,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_23": 0.0,
+   "mm_24": 39.9,
+   "mm_25": 0.0,
+   "mm_26": 0.0
+  }
+ },
+ {
+  "split": 4,
+  "repeat": 1,
+  "seed": 114,
+  "arm": "frame",
+  "test_day": "0810",
+  "threshold": 5.2572,
+  "kept_epoch": 8,
+  "test_average_precision": 0.999,
+  "alarms_of_clips": {
+   "fire": "237/240",
+   "fire/after_flame": "59/59",
+   "fire/flame": "25/25",
+   "fire/smoke_only": "153/156",
+   "no_event": "2/148",
+   "vapour": "0/165"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 237,
+    "vapour": 0,
+    "no_event": 2
+   },
+   {
+    "fire": 237,
+    "vapour": 0,
+    "no_event": 2
+   },
+   {
+    "fire": 237,
+    "vapour": 0,
+    "no_event": 2
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 5,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [
+   "mm_25 (before fire)"
+  ],
+  "delay_seconds": {
+   "mm_23": 0.0,
+   "mm_24": 59.9,
+   "mm_25": 0.0,
+   "mm_26": 0.0
+  }
+ },
+ {
+  "split": 4,
+  "repeat": 1,
+  "seed": 114,
+  "arm": "gru",
+  "test_day": "0810",
+  "threshold": 4.9073,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9987,
+  "alarms_of_clips": {
+   "fire": "226/240",
+   "fire/after_flame": "55/59",
+   "fire/flame": "25/25",
+   "fire/smoke_only": "146/156",
+   "no_event": "0/148",
+   "vapour": "0/165"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 228,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 227,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 228,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 5,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_23": 0.0,
+   "mm_24": 159.8,
+   "mm_25": 0.0,
+   "mm_26": 17.7
+  }
+ },
+ {
+  "split": 4,
+  "repeat": 2,
+  "seed": 124,
+  "arm": "frame",
+  "test_day": "0810",
+  "threshold": 5.2257,
+  "kept_epoch": 8,
+  "test_average_precision": 0.998,
+  "alarms_of_clips": {
+   "fire": "200/240",
+   "fire/after_flame": "43/59",
+   "fire/flame": "25/25",
+   "fire/smoke_only": "132/156",
+   "no_event": "0/148",
+   "vapour": "0/165"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 200,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 200,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 200,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 5,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_23": 103.3,
+   "mm_24": 299.7,
+   "mm_25": 0.0,
+   "mm_26": 53.2
+  }
+ },
+ {
+  "split": 4,
+  "repeat": 2,
+  "seed": 124,
+  "arm": "gru",
+  "test_day": "0810",
+  "threshold": 4.7485,
+  "kept_epoch": 8,
+  "test_average_precision": 0.9979,
+  "alarms_of_clips": {
+   "fire": "233/240",
+   "fire/after_flame": "59/59",
+   "fire/flame": "25/25",
+   "fire/smoke_only": "149/156",
+   "no_event": "0/148",
+   "vapour": "0/165"
+  },
+  "alarms_with_shuffled_frame_order": [
+   {
+    "fire": 234,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 234,
+    "vapour": 0,
+    "no_event": 0
+   },
+   {
+    "fire": 235,
+    "vapour": 0,
+    "no_event": 0
+   }
+  ],
+  "fire_experiments_found": "4/4",
+  "experiments_without_fire": 5,
+  "vapour_experiments_with_false_alarm": "0/3",
+  "experiments_with_false_alarm": [],
+  "delay_seconds": {
+   "mm_23": 0.0,
+   "mm_24": 139.9,
+   "mm_25": 0.0,
+   "mm_26": 0.0
+  }
+ }
+]

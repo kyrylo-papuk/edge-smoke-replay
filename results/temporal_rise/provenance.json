@@ -1,0 +1,18 @@
+{
+  "repository_commit": "e796bf36988226b8bc657872bdc83c6cbad791cd",
+  "archive_url": "https://ndownloader.figshare.com/files/63017020",
+  "expected_md5": "a28b6fea8bf056cce67c8306620549b3",
+  "clips_wanted": 12567,
+  "archive_md5": "a28b6fea8bf056cce67c8306620549b3",
+  "archive_bytes": 5952102541,
+  "archive_md5_ok": true,
+  "from_archive": 12567,
+  "archive_member_examples": [
+    "videos",
+    "videos/0-0-2019-08-11-6282-1154-6769-1641-180-180-9359-1565554950-1565555125.mp4",
+    "videos/0-0-2019-01-11-6304-884-6807-1387-180-180-3643-1547214850-1547215025.mp4",
+    "videos/0-14-2018-11-12-763-1032-1265-1534-180-180-5279-1542034455-1542034630.mp4",
+    "videos/0-12-2019-04-01-1626-1015-2129-1518-180-180-10937-1554159870-1554160045.mp4"
+  ],
+  "download_seconds": 69.916787908
+}

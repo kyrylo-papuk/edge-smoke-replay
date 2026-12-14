@@ -1,0 +1,221 @@
+{
+  "status": "incomplete",
+  "comparable": false,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.236",
+    "datasets": "3.6.0",
+    "huggingface-hub": "1.33.0",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.1.3"
+  },
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "execution_mode": "parallel",
+  "checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "budget_hours": 2.0,
+  "seed": 43,
+  "data_manifest_sha256": "3aea81debddf0ee816dcbd99f886d51d46cd1604df72fb2d631cc96e2b9fc9ee",
+  "pilot_seconds": [
+    79.42707292000023,
+    79.35196884399966
+  ],
+  "epochs": 40,
+  "expected_steps": 11280,
+  "runs": [
+    {
+      "status": "complete",
+      "epochs_seconds": [
+        58.757692340000176,
+        54.118893773999844,
+        54.09855134400004,
+        54.670507466000345,
+        54.81941548699979,
+        54.360132697000154,
+        54.29565986800026,
+        54.584328797000126,
+        54.5615282280005,
+        54.844410994999635,
+        54.51963880299991,
+        54.48424838400024,
+        54.82066946499981,
+        55.0642637280007,
+        54.97028106400012,
+        54.994461117000355,
+        55.011134731999846,
+        55.052172929000335,
+        54.72660562100009,
+        54.72467658300047,
+        54.97113700299997,
+        54.6658731309999,
+        54.67685817599977,
+        54.299967298999945,
+        54.69565537200015,
+        54.484912902999895,
+        54.71514634200048,
+        54.671097676999125,
+        54.656350649999695,
+        54.654432586999974,
+        54.79873100199984,
+        54.79250141600005,
+        55.29471527900023,
+        54.76966222699957,
+        55.071418344999984,
+        55.35734571899957,
+        54.98316971599979,
+        55.056276711000464,
+        55.05700467099996,
+        54.839749679000306,
+        57.97547218700038
+      ],
+      "batches": 11280,
+      "optimizer_steps": 11280,
+      "skipped_amp_steps": 0,
+      "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "config": {
+        "run": "/kaggle/working/ablation_s43/main/A",
+        "data": "/kaggle/working/ablation_s43/data/A/data.yaml",
+        "checkpoint": "/kaggle/working/ablation_s43/initial_yolo11n.pt",
+        "variant": "A",
+        "phase": "main",
+        "epochs": 40,
+        "imgsz": 416,
+        "batch": 16,
+        "seed": 43
+      },
+      "elapsed_seconds": 2211.214435263,
+      "completed_epochs": 41,
+      "exports": {
+        "best": {
+          "path": "/kaggle/working/ablation_s43/main/A/weights/best.onnx",
+          "sha256": "035e78bc699c3e2bca3544b8f8118fc7966f302daefdb2fdbdff6c01286975c0",
+          "input_shape": [
+            1,
+            3,
+            416,
+            416
+          ],
+          "output_shape": [
+            1,
+            6,
+            3549
+          ]
+        },
+        "last": {
+          "path": "/kaggle/working/ablation_s43/main/A/weights/last.onnx",
+          "sha256": "f79f776125693622837d3221e3aba105b9eda4d75a12e3733a633dcb47b81232",
+          "input_shape": [
+            1,
+            3,
+            416,
+            416
+          ],
+          "output_shape": [
+            1,
+            6,
+            3549
+          ]
+        }
+      }
+    },
+    {
+      "status": "complete",
+      "epochs_seconds": [
+        60.17967353699987,
+        54.89519011599987,
+        55.124417675999666,
+        54.89942428199993,
+        55.05276145500011,
+        54.90351324199946,
+        54.98728679499982,
+        54.86751661800008,
+        55.29534533900005,
+        54.8005024819995,
+        55.273739621999994,
+        54.69672137999987,
+        54.916705157999786,
+        55.456942950000666,
+        55.35912649599959,
+        55.19549153400021,
+        55.15070615500008,
+        55.38391548999971,
+        55.189657183000236,
+        55.26015060200007,
+        55.35505584200018,
+        55.27969268900051,
+        55.082014139999956,
+        54.99288418699962,
+        54.91731579499992,
+        55.31867779200002,
+        55.144977232999736,
+        55.14671444600026,
+        55.23579762999998,
+        55.032171233000554,
+        55.285663910999574,
+        55.227127368000765,
+        55.15019445500002,
+        55.30515751100029,
+        55.29679985999974,
+        55.71826713599967,
+        55.13284604100045,
+        55.59759583899995,
+        55.43659499399928,
+        54.64642195500073,
+        56.97331152600054
+      ],
+      "batches": 11280,
+      "optimizer_steps": 11280,
+      "skipped_amp_steps": 0,
+      "initial_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "config": {
+        "run": "/kaggle/working/ablation_s43/main/B",
+        "data": "/kaggle/working/ablation_s43/data/B/data.yaml",
+        "checkpoint": "/kaggle/working/ablation_s43/initial_yolo11n.pt",
+        "variant": "B",
+        "phase": "main",
+        "epochs": 40,
+        "imgsz": 416,
+        "batch": 16,
+        "seed": 43
+      },
+      "elapsed_seconds": 2225.783212209,
+      "completed_epochs": 41,
+      "exports": {
+        "best": {
+          "path": "/kaggle/working/ablation_s43/main/B/weights/best.onnx",
+          "sha256": "a9707dafb4121fadd0b7315b415491ad53cd0fa03dfb7d677509d74c5ba32f5a",
+          "input_shape": [
+            1,
+            3,
+            416,
+            416
+          ],
+          "output_shape": [
+            1,
+            6,
+            3549
+          ]
+        },
+        "last": {
+          "path": "/kaggle/working/ablation_s43/main/B/weights/last.onnx",
+          "sha256": "a52ec55f3333cf6014afb1cc212406756ef1c2a4743e03a81a941423449f45fd",
+          "input_shape": [
+            1,
+            3,
+            416,
+            416
+          ],
+          "output_shape": [
+            1,
+            6,
+            3549
+          ]
+        }
+      }
+    }
+  ],
+  "error": "Epoch/update counts differ from the paired design; do not report an ablation effect"
+}

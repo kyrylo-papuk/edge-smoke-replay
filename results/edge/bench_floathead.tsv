@@ -1,0 +1,4 @@
+model	kind	threads	frames	total_p50_ms	total_p95_ms	infer_p50_ms	peak_rss_mb	file_mb
+survany_int8_floathead	yolox	1	351	25.1	28.6	24.3	136	5.5
+survany_int8_floathead	yolox	2	351	17.1	23.6	16.4	135	5.5
+survany_int8_floathead	yolox	4	351	14.2	17.5	13.4	135	5.5

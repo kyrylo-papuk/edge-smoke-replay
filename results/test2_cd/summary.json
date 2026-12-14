@@ -1,0 +1,326 @@
+{
+ "videos_scored": 35,
+ "too_short": [
+  "fsfire_006",
+  "fsfire_007",
+  "mfire_012"
+ ],
+ "frames_per_window": 36,
+ "stride": 18,
+ "rate": 5,
+ "scored_by_truth": {
+  "event": 15,
+  "no_event": 15,
+  "unclear": 5
+ },
+ "arms": {
+  "frame": {
+   "models": 15,
+   "event": {
+    "median": 7,
+    "min": 2,
+    "max": 10
+   },
+   "no_event": {
+    "median": 2,
+    "min": 1,
+    "max": 7
+   },
+   "unclear": {
+    "median": 3,
+    "min": 0,
+    "max": 3
+   }
+  },
+  "gru": {
+   "models": 15,
+   "event": {
+    "median": 7,
+    "min": 1,
+    "max": 11
+   },
+   "no_event": {
+    "median": 3,
+    "min": 0,
+    "max": 7
+   },
+   "unclear": {
+    "median": 3,
+    "min": 0,
+    "max": 4
+   }
+  }
+ },
+ "models": [
+  {
+   "split": 0,
+   "repeat": 0,
+   "arm": "frame",
+   "threshold": 5.390191078186035,
+   "event": "2/15",
+   "no_event": "1/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 0,
+   "repeat": 0,
+   "arm": "gru",
+   "threshold": 3.167534828186035,
+   "event": "9/15",
+   "no_event": "3/15",
+   "unclear": "2/5"
+  },
+  {
+   "split": 0,
+   "repeat": 1,
+   "arm": "frame",
+   "threshold": 5.587782382965088,
+   "event": "4/15",
+   "no_event": "1/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 0,
+   "repeat": 1,
+   "arm": "gru",
+   "threshold": 5.266655921936035,
+   "event": "6/15",
+   "no_event": "2/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 0,
+   "repeat": 2,
+   "arm": "frame",
+   "threshold": 5.687066078186035,
+   "event": "5/15",
+   "no_event": "1/15",
+   "unclear": "2/5"
+  },
+  {
+   "split": 0,
+   "repeat": 2,
+   "arm": "gru",
+   "threshold": 3.9853243827819824,
+   "event": "10/15",
+   "no_event": "3/15",
+   "unclear": "4/5"
+  },
+  {
+   "split": 1,
+   "repeat": 0,
+   "arm": "frame",
+   "threshold": 3.879682779312134,
+   "event": "10/15",
+   "no_event": "4/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 1,
+   "repeat": 0,
+   "arm": "gru",
+   "threshold": 3.192857503890991,
+   "event": "10/15",
+   "no_event": "6/15",
+   "unclear": "4/5"
+  },
+  {
+   "split": 1,
+   "repeat": 1,
+   "arm": "frame",
+   "threshold": 5.01768684387207,
+   "event": "5/15",
+   "no_event": "2/15",
+   "unclear": "2/5"
+  },
+  {
+   "split": 1,
+   "repeat": 1,
+   "arm": "gru",
+   "threshold": 4.831923007965088,
+   "event": "7/15",
+   "no_event": "4/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 1,
+   "repeat": 2,
+   "arm": "frame",
+   "threshold": 4.908420085906982,
+   "event": "7/15",
+   "no_event": "2/15",
+   "unclear": "1/5"
+  },
+  {
+   "split": 1,
+   "repeat": 2,
+   "arm": "gru",
+   "threshold": 3.458197832107544,
+   "event": "11/15",
+   "no_event": "7/15",
+   "unclear": "4/5"
+  },
+  {
+   "split": 2,
+   "repeat": 0,
+   "arm": "frame",
+   "threshold": 5.772786617279053,
+   "event": "7/15",
+   "no_event": "1/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 2,
+   "repeat": 0,
+   "arm": "gru",
+   "threshold": 5.065375328063965,
+   "event": "2/15",
+   "no_event": "2/15",
+   "unclear": "1/5"
+  },
+  {
+   "split": 2,
+   "repeat": 1,
+   "arm": "frame",
+   "threshold": 2.2857666015625,
+   "event": "8/15",
+   "no_event": "2/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 2,
+   "repeat": 1,
+   "arm": "gru",
+   "threshold": 4.192030429840088,
+   "event": "8/15",
+   "no_event": "3/15",
+   "unclear": "4/5"
+  },
+  {
+   "split": 2,
+   "repeat": 2,
+   "arm": "frame",
+   "threshold": 2.1677517890930176,
+   "event": "9/15",
+   "no_event": "3/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 2,
+   "repeat": 2,
+   "arm": "gru",
+   "threshold": 3.932807207107544,
+   "event": "6/15",
+   "no_event": "2/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 3,
+   "repeat": 0,
+   "arm": "frame",
+   "threshold": 4.402615070343018,
+   "event": "4/15",
+   "no_event": "1/15",
+   "unclear": "0/5"
+  },
+  {
+   "split": 3,
+   "repeat": 0,
+   "arm": "gru",
+   "threshold": 4.780544757843018,
+   "event": "7/15",
+   "no_event": "1/15",
+   "unclear": "1/5"
+  },
+  {
+   "split": 3,
+   "repeat": 1,
+   "arm": "frame",
+   "threshold": 3.0644938945770264,
+   "event": "10/15",
+   "no_event": "7/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 3,
+   "repeat": 1,
+   "arm": "gru",
+   "threshold": 2.028822183609009,
+   "event": "10/15",
+   "no_event": "5/15",
+   "unclear": "4/5"
+  },
+  {
+   "split": 3,
+   "repeat": 2,
+   "arm": "frame",
+   "threshold": 4.790961265563965,
+   "event": "5/15",
+   "no_event": "1/15",
+   "unclear": "2/5"
+  },
+  {
+   "split": 3,
+   "repeat": 2,
+   "arm": "gru",
+   "threshold": 3.100653886795044,
+   "event": "4/15",
+   "no_event": "1/15",
+   "unclear": "1/5"
+  },
+  {
+   "split": 4,
+   "repeat": 0,
+   "arm": "frame",
+   "threshold": 5.246962070465088,
+   "event": "7/15",
+   "no_event": "2/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 4,
+   "repeat": 0,
+   "arm": "gru",
+   "threshold": 5.35400390625,
+   "event": "7/15",
+   "no_event": "0/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 4,
+   "repeat": 1,
+   "arm": "frame",
+   "threshold": 5.257161617279053,
+   "event": "7/15",
+   "no_event": "4/15",
+   "unclear": "3/5"
+  },
+  {
+   "split": 4,
+   "repeat": 1,
+   "arm": "gru",
+   "threshold": 4.90733528137207,
+   "event": "1/15",
+   "no_event": "1/15",
+   "unclear": "0/5"
+  },
+  {
+   "split": 4,
+   "repeat": 2,
+   "arm": "frame",
+   "threshold": 5.22569465637207,
+   "event": "5/15",
+   "no_event": "1/15",
+   "unclear": "0/5"
+  },
+  {
+   "split": 4,
+   "repeat": 2,
+   "arm": "gru",
+   "threshold": 4.748480796813965,
+   "event": "8/15",
+   "no_event": "4/15",
+   "unclear": "3/5"
+  }
+ ]
+}

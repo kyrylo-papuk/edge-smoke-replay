@@ -1,0 +1,19 @@
+{
+  "run": "/kaggle/working/temporal/split2_r1/frame",
+  "arm": "frame",
+  "split": 2,
+  "repeat": 1,
+  "seed": 112,
+  "videos": "/tmp/rise/videos",
+  "splits_dir": "/tmp/rise/split",
+  "size": 180,
+  "crop": 160,
+  "batch": 16,
+  "epochs": 8,
+  "lr": 0.0003,
+  "hidden": 64,
+  "backbone": "mobilenet_v3_small",
+  "workers": 2,
+  "limit": 0,
+  "excluded": []
+}
