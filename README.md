@@ -377,13 +377,13 @@ What this shows:
   the larger count in 5 pairs and the smaller in 2. In one run (4 August, seed 112) it alarms on
   all 19 clips before the fire of one experiment, where the other five models of that day raise
   none.
-- **Correct frame order adds nothing measurable.** The ConvGRU output does depend on order, but
-  little: with shuffled frames a clip score changes by 0.012 in the median (thresholds are 2 to
-  6 on that scale), and a median of 3 clips per evaluation change sides, 16 at most, out of 255
-  to 736. The changes go both ways, so the totals move by at most 5 fire clips and 3 no-event
-  clips, and the shuffled network is neither better nor worse. This does not show that the
-  network ignores time; it shows no advantage from the true order in this experiment. The
-  appendix repeats the control on a second video set.
+- **No consistent advantage of the original frame order.** Shuffling does change the ConvGRU
+  output: a median of 3 clips per evaluation change sides, 16 at most, out of 255 to 736, and
+  single scores move by up to 8.7. The changes go both ways, and the totals move by at most 5
+  fire clips and 3 no-event clips, sometimes up and sometimes down. So across the evaluated
+  models and orders the original order shows no consistent advantage. This does not show that
+  the network ignores time, and it does not prove that the effect is zero. The appendix repeats
+  the control on a second video set.
 - **Dry ice and mist raised no alarm:** 0 of 117 dry-ice clips in the six models tested on
   4 August and 0 of 165 mist clips in the six models tested on 10 August. Each vapour kind is
   tested on a day when it was absent from training: dry ice occurs only on 4 August and mist only
@@ -539,9 +539,9 @@ about look-alikes; it is here because it repeats the order control. Records:
 
 ## What I would do next
 
-1. **Give the recurrent network something only time can show.** In Experiment 2 the ConvGRU
-   gained nothing measurable from frame order. My hypothesis is that nothing in the set-up made
-   time necessary. I would try the two inputs Bosch's patents describe: frames in direct
+1. **Give the recurrent network something only time can show.** In Experiment 2 the original
+   frame order showed no consistent advantage. My hypothesis is that nothing in the set-up made
+   time necessary. I would test the two inputs Bosch's patents describe: frames in direct
    succession at full frame rate (US 12,387,581 B2) and grayscale frames with the background
    removed (DE 10 2023 201 938 A1), and a loss on every frame instead of the clip mean.
 2. **Train on look-alikes that move like smoke.** Machine steam next to real smoke, filmed by a
